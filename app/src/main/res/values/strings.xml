@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">夫妻纪念日</string>
+    <string name="widget_name">相识天数</string>
+    <string name="widget_description">在桌面展示相识天数</string>
+</resources>
